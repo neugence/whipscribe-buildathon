@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,interactive-widget=resizes-content"><title>Launch review · WhipScribe reader study</title><link rel="stylesheet" href="reader.css"></head>
+<body><main>
+<header><div class="brand"><span aria-hidden="true" class="wave">∿</span> WhipScribe</div><h1>Launch review</h1><p class="meta">Product team <span>·</span> 4 speakers <span>·</span> English</p></header>
+<div class="tools"><h2>Transcript</h2><button id="find" aria-expanded="false" aria-controls="search">Find a phrase</button></div>
+<form id="search" role="search" hidden><label for="query">Find in transcript</label><div class="searchrow"><input id="query" type="search" autocomplete="off" placeholder="Try “Friday”"><button type="button" id="close">Close</button></div><div id="count" role="status"></div></form>
+<div id="segments"></div><section id="processing" hidden><h3>Preparing your transcript</h3><p>Speaker labels and timestamps will appear here when the transcript is ready.</p></section>
+<section id="player" aria-label="Recording"><div class="now"><span class="dot"></span><span id="speaker">Meeting audio</span><span id="clock">0:00</span></div><audio controls preload="metadata" src="launch-review.wav"></audio></section>
+</main><script src="sample.js"></script><script src="reader.js"></script></body></html>
