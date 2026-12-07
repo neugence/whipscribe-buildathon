@@ -1,0 +1,34 @@
+[
+  [
+    "Maya",
+    "Before we pick a launch date, what happened in the mobile trial?"
+  ],
+  [
+    "Dev",
+    "On slower phones the first transcript took twelve seconds. The cached version opened in two."
+  ],
+  [
+    "Noor",
+    "Three readers missed the decision because the speaker changed in the middle of the paragraph."
+  ],
+  [
+    "Ivo",
+    "Can we ship the speaker labels separately and hold the download change for next week?"
+  ],
+  [
+    "Maya",
+    "Yes. On Friday we ship the labels to the pilot group. Keep downloads unchanged."
+  ],
+  [
+    "Dev",
+    "I will check the first fifty sessions and report any missing timestamps."
+  ],
+  [
+    "Noor",
+    "I will ask readers to find the decision and play the sentence where it was made."
+  ],
+  [
+    "Ivo",
+    "Then we review those results on Monday before expanding the rollout."
+  ]
+]
