@@ -1,29 +1,28 @@
-**Track** 0 · planned Track 1 and Track 4
+**Track 0** · Rudra Pratap Singh · Bengaluru, India · [LinkedIn](https://www.linkedin.com/in/rudra0812singh/)
 
-**What this does**
+## AI engineering and technology consulting
 
-I’m Rudra Pratap Singh, a software engineer in Bengaluru. I previously worked in football performance analysis and quality control. A hard part of reviewing match notes is keeping a correction attached to the evidence that prompted it. I want to test that problem with WhipScribe.
+I’m an AI engineer working in technology consulting across consumer goods, manufacturing and business operations. I work with client teams to understand how they make decisions, identify where automation can help, and build the systems behind it.
 
-**How to try it**
+My work ranges from inventory exception management to document retrieval and workflow automation. A recurring design question is how to give people enough evidence to check a recommendation before acting on it.
 
-Start with [Switchyard](https://github.com/rudra0812/switchyard). Compare the effect of one stalled robot under a local hold and a fleet stop. Then see [Driving video compression](https://github.com/rudra0812/driving-video-compression) for how I measured the cost of preserving perception outputs.
+## Independent applied research
 
-**What works, what does not yet**
+I study how engineering decisions affect the reliability of AI and autonomous systems. Two experiments illustrate my approach.
 
-The projects above are public case studies. My reader experiment uses scripted dialogue. My next steps are to audit the signed-in reader on laptop and phone, then test a recording of my own match review through the API.
+- **[Switchyard · Multi-robot coordination](https://github.com/rudra0812/switchyard)** — When one warehouse robot stalls, how much of the fleet needs to wait? I compared local holds with fleet-wide stops in simulation, then tested how physical robot dimensions change the routes that remain feasible.
+- **[Driving video compression · Computer vision](https://github.com/rudra0812/driving-video-compression)** — How much visual information can a driving system discard before its predictions change? I measured the trade-off between archive size, scene segmentation and estimated motion.
 
-**What I learned or had to look up**
+## What I’m exploring with WhipScribe
 
-A search result can be verbatim and still mislead. The person who first assigns an assist may retract it several lines later. I want to make both moments easy to verify before exporting a report.
+A transcript can quote someone exactly and still leave the reader with the wrong conclusion. In a match review, an analyst might credit one player with an assist and correct the attribution several minutes later. A search for the original phrase can miss the correction entirely.
 
-**About me** Rudra Pratap Singh · contact via LinkedIn
+For **Track 1**, I plan to evaluate how easily readers can move from a search result to the surrounding conversation on mobile and desktop. For **Track 4**, I’m developing Touchline, a reader that helps analysts find related statements, replay the evidence and export timestamped excerpts for review.
+
+The local prototype supports timed transcripts and audio playback. I’ve tested retrieval on scripted examples and the API client against simulated responses. The next test is whether a reviewer using a real recording can identify the final attribution faster without missing a correction.
 
 ## Track record
 
 - LinkedIn: https://www.linkedin.com/in/rudra0812singh/
-- Shipped apps: No store listing claimed
-- Hackathon wins: None claimed
-- Team lead: No public claim
-- Team projects: No private employer work linked
 - Proudest work: https://github.com/rudra0812/switchyard
-- Contributions elsewhere: No merged external PR claimed
+- Additional research: https://github.com/rudra0812/driving-video-compression
